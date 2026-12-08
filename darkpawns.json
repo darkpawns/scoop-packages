@@ -1,0 +1,24 @@
+{
+    "version": "1.0.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zax0rz/darkpawns/releases/download/v1.0.0/darkpawns_1.0.0_windows_amd64.zip",
+            "bin": [
+                "darkpawns_1.0.0_windows_amd64/darkpawns.exe",
+                "darkpawns_1.0.0_windows_amd64/darkpawns-server.exe"
+            ],
+            "hash": "9414819031a542ea280aeaa365f40e2f1d0cb9aadc761a130b7559a04d72692c"
+        },
+        "arm64": {
+            "url": "https://github.com/zax0rz/darkpawns/releases/download/v1.0.0/darkpawns_1.0.0_windows_arm64.zip",
+            "bin": [
+                "darkpawns_1.0.0_windows_arm64/darkpawns.exe",
+                "darkpawns_1.0.0_windows_arm64/darkpawns-server.exe"
+            ],
+            "hash": "baf0d939ccff8165405e442c72d08f00562b196a0186dead3c4860fe3fa802f0"
+        }
+    },
+    "homepage": "https://darkpawns.org",
+    "license": "https://github.com/zax0rz/darkpawns/blob/main/LICENSE",
+    "description": "Self-hostable Dark Pawns MUD server (portable launcher, DikuMUD lineage)."
+}
