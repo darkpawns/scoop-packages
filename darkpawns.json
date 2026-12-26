@@ -1,21 +1,21 @@
 {
-    "version": "1.0.2",
+    "version": "1.0.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zax0rz/darkpawns/releases/download/v1.0.2/darkpawns_1.0.2_windows_amd64.zip",
+            "url": "https://github.com/zax0rz/darkpawns/releases/download/v1.0.3/darkpawns_1.0.3_windows_amd64.zip",
             "bin": [
-                "darkpawns_1.0.2_windows_amd64/darkpawns.exe",
-                "darkpawns_1.0.2_windows_amd64/darkpawns-server.exe"
+                "darkpawns_1.0.3_windows_amd64/darkpawns.exe",
+                "darkpawns_1.0.3_windows_amd64/darkpawns-server.exe"
             ],
-            "hash": "df4a587a03c5033035c05ca1bb11201c25071cbfba5ea79523f5b7889c417f57"
+            "hash": "7c55239a2e06d89b873b5c50c697d8c4ba8e4407f4cd2e5463047b5cc6121402"
         },
         "arm64": {
-            "url": "https://github.com/zax0rz/darkpawns/releases/download/v1.0.2/darkpawns_1.0.2_windows_arm64.zip",
+            "url": "https://github.com/zax0rz/darkpawns/releases/download/v1.0.3/darkpawns_1.0.3_windows_arm64.zip",
             "bin": [
-                "darkpawns_1.0.2_windows_arm64/darkpawns.exe",
-                "darkpawns_1.0.2_windows_arm64/darkpawns-server.exe"
+                "darkpawns_1.0.3_windows_arm64/darkpawns.exe",
+                "darkpawns_1.0.3_windows_arm64/darkpawns-server.exe"
             ],
-            "hash": "cbf355021ca4c51f06a52d47036ac43ce3ecfecf93f4a73472efd957196096b8"
+            "hash": "012826f80489e56318b9c92bdc6f04da117e6fdde284e90c076739ef1f401cd0"
         }
     },
     "homepage": "https://darkpawns.org",
